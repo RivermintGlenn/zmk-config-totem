@@ -354,13 +354,13 @@ display-name = "BASE";
 // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
 // ┃ STKY SHFT ┃     Z     ┃     X     ┃     C     ┃     V     ┃     B     ┃   ┃     N     ┃     M     ┃     ,     ┃     .     ┃     /     ┃ STKY SHFT ┃
 // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
-//                                     ┃    ESC    ┃  BSPC NAV ┃  DEL NUM  ┃   ┃ TAB MOUSE ┃  SPC SYM  ┃  RET ADJ  ┃
+//                                     ┃  ESC SYM  ┃  BSPC NAV ┃  DEL NUM  ┃   ┃ TAB MOUSE ┃  SPC SYM  ┃  RET ADJ  ┃
 //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
  bindings = <
                 &kp Q       &kp W       &kp E       &kp R       &kp T           &kp Y       &kp U       &kp I       &kp O       &kp P
                 &hm_lp LCTRL A &hm_lr LALT S &hm_lm LGUI D &hm_li LSHFT F &kp G           &kp H       &hm_ri LSHFT J &hm_rm LGUI K &hm_rr LALT L &hm_rp LCTRL SEMI
     &sk_mt LSHFT LSHFT &kp Z       &kp X       &kp C       &kp V       &kp B           &kp N       &kp M       &kp COMMA   &kp DOT     &kp FSLH    &sk_mt RSHFT RSHFT
-                                        &kp ESC     &thumb NAV BSPC &thumb NUM DEL     &thumb MOUSE TAB &space SYM SPACE &thumb ADJ RET
+                                        &thumb SYM ESC &thumb NAV BSPC &thumb NUM DEL     &thumb MOUSE TAB &space SYM SPACE &thumb ADJ RET
                         >;
                 };
 
@@ -426,7 +426,7 @@ display-name = "SYM";
 // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
 // ┃     ~     ┃     <     ┃     |     ┃     -     ┃     >     ┃     /     ┃   ┃     ;     ┃     "     ┃     '     ┃     `     ┃     \     ┃    ```    ┃
 // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
-//                                     ┃     \     ┃     %     ┃     :     ┃   ┃           ┃    HELD   ┃           ┃
+//                                     ┃ \ or HELD ┃     %     ┃     :     ┃   ┃           ┃    HELD   ┃           ┃
 //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
  bindings = <
                 &kp LBKT    &kp LBRC    &kp RBRC    &kp RBKT    &kp QMARK       &kp DOT     &kp EXCL    &kp AT      &kp HASH    &dot_dot
