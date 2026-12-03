@@ -3,4 +3,6 @@ include:
     shield: totem_left
   - board: xiao_ble//zmk
     shield: totem_right
-# there is no settingsreset (needed) for the XIAO
+  # Flash to both halves to wipe split pairing + BT bonds (e.g. after replacing a half)
+  - board: xiao_ble//zmk
+    shield: settings_reset

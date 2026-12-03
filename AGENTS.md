@@ -53,7 +53,7 @@ The thumbs use `&thumb` / `&space` hold-taps with `retro-tap`: holding a thumb k
 
 - **Don't redefine `zip_scroll_scaler`** (or other built-in input processors). `<input/processors.dtsi>` already provides them. Redefining one crashed the firmware (commit `6251cf8`).
 - The board is **`xiao_ble//zmk`**, not the legacy `seeeduino_xiao_ble` (commit `afad12d`). Use the new name everywhere, including `requires` in `totem.zmk.yml`.
-- The XIAO doesn't need a settings-reset build.
+- Keep the `settings_reset` build in `build.yaml`. The left half (central) remembers which right half it was paired with, so a replacement half won't connect until both halves are flashed with `settings_reset-xiao_ble-zmk.uf2` and then with the normal firmware again.
 
 ## Building / testing
 
